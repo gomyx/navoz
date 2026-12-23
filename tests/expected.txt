@@ -1,0 +1,2 @@
+{"exp": 1798026184, "iat": 1798025284, "sub": "user42"}
+rejected: bad signature
